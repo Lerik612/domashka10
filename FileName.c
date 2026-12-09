@@ -6,6 +6,12 @@ float area_square(float a) //площадь квадрата
 {
 	return a * a;
 }
+void print_definition(void)
+{
+    printf("Квадрат - это четырёхугольник, у которого все стороны\n");
+    printf("равны и все углы прямые (по 90 градусов).\n");
+    printf("Площадь квадрата: S = a * a, где a - длина стороны.\n");
+}
 void draw_square(int a, char ch)
 {
     int i, j;
@@ -42,8 +48,9 @@ int main() {
     do {
         printf("\n===== МЕНЮ (фигура: квадрат) =====\n");
         printf("1 - рассчитать площадь\n");
-        printf("2 - нарисовать фигуру\n");
-        printf("3 - сравнить два квадрата по площади\n");
+		 printf("2 - вывести определение фигуры\n");
+        printf("3 - нарисовать фигуру\n");
+        printf("4 - сравнить два квадрата по площади\n");
         printf("Ваш выбор: ");
         scanf("%d", &choice);
 
@@ -54,14 +61,18 @@ int main() {
                 side, area_square((float)side));
             break;
 
-        case 2:
+			case 2:
+            print_definition();
+            break;
+
+        case 3:
             side = get_side();
             printf("Введите символ для рисования: ");
             scanf(" %c", &symbol);     
             draw_square(side, symbol);
             break;
 
-        case 3:
+        case 4:
             printf("Первый квадрат:\n");
             side = get_side();
             printf("Второй квадрат:\n");
