@@ -17,7 +17,7 @@
 6. Конец программы.
 ## 3. Блок-схема и код
 Блок-схема работы 10
-![Блок-схема работы 10]()
+![Блок-схема работы 10](https://github.com/Lerik612/domashka10/blob/master/diagr.jpg)
 ```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <locale.h>
